@@ -1,7 +1,7 @@
 # Module 7.8 - Docker for local development
 
 ## Demo project for DevOps Bootcamp by [TechWorld with Nana](https://www.techworld-with-nana.com/):
-Use Docker for local development
+Developing with Docker
 
 ## Technologies used:
 - Docker
@@ -10,9 +10,9 @@ Use Docker for local development
 - MongoExpress
 
 ## Project description:
-- Create Dockerfile for Node.js application and build Docker image
-- Run Node.js application in Docker container and connect to MongoDB database container locally
-- Also run MongoExpress container as a UI of the MongoDB database
+- Run MongoDB in a Docker container
+- Run MongoExpress in a container and configure it to talk with the MongoDB
+- Use MongoDB container for Node.js application
 
 ## Implementation steps:
 1. Clone [starting code](https://gitlab.com/twn-devops-bootcamp/latest/07-docker/js-app/-/tree/feature/starting-code) of demo project
